@@ -12,3 +12,5 @@ frontend/dist/
 .env.*
 !.env.example
 Thumbs.db
+.venv/
+*.db
